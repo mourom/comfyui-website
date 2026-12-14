@@ -4,14 +4,10 @@
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="dns-prefetch" href="//www.google.com">
-    <link rel="preconnect" href="//www.googlesyndication.com">
-    <link rel="preconnect" href="//lmolokzzzzzkyxyqrduq.supabase.co">
-    <!-- ========== [广告] Adsterra 域名预连接 (EffectiveCPMNetwork / Preconnect) ========== -->
-    <link rel="preconnect" href="//pl29537044.effectivecpmnetwork.com">
-    <link rel="preconnect" href="//pl29537045.effectivecpmnetwork.com">
-    <!-- ========== [/广告] Adsterra 域名预连接 ========== -->
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" as="style">
+    <link rel="preconnect" href="https://lmolokzzzzzkyxyqrduq.supabase.co">
+    <!-- ========== [广告] Adsterra 广告域名预连接 ========== -->
+    <link rel="preconnect" href="https://bauval.org">
+    <!-- ========== [/广告] Adsterra 广告域名预连接 ========== -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ComfyUI</title>
@@ -20,13 +16,16 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="manifest" href="site.webmanifest">
-    <!-- ========== [广告] Google AdSense (ca-pub-4270853530681429) ========== -->
+    <!-- ========== [广告] Google AdSense (暂时屏蔽) ========== -->
+    <!--
+    <link rel="preconnect" href="//pagead2.googlesyndication.com">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4270853530681429"
      crossorigin="anonymous"></script>
-    <!-- ========== [/广告] Google AdSense ========== -->
+    -->
+    <!-- ========== [/广告] Google AdSense (暂时屏蔽) ========== -->
 
-    <!-- ========== [广告] Adsterra 社交栏 (Social Bar / ID: 29436545) ========== -->
-    <script src="https://pl29537044.effectivecpmnetwork.com/fc/1e/bf/fc1ebf52cb636d1e8bd2c235c45f3761.js"></script>
+    <!-- ========== [广告] Adsterra 社交栏 ========== -->
+    <script data-cfasync="false" src="https://bauval.org/14/fc1ebf52cb636d1e8bd2c235c45f3761"></script>
     <!-- ========== [/广告] Adsterra 社交栏 ========== -->
     <style>
         :root {
@@ -677,6 +676,141 @@
             transition: all 0.3s ease;
             z-index: -1;
         }
+
+        /* Light theme */
+        body {
+            color: #1f2937;
+            background-color: #ffffff;
+        }
+
+        nav {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-bottom-color: rgba(15, 23, 42, 0.1);
+        }
+
+        nav:hover { border-bottom-color: rgba(15, 23, 42, 0.18); }
+
+        .nav-links a {
+            color: rgba(31, 41, 55, 0.78);
+            background: rgba(15, 23, 42, 0.04);
+            border-color: rgba(15, 23, 42, 0.08);
+        }
+
+        .nav-links a:hover {
+            color: #111827;
+            background: rgba(15, 23, 42, 0.08);
+            border-color: rgba(15, 23, 42, 0.14);
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.12), 0 0 15px rgba(102, 126, 234, 0.15);
+        }
+
+        .header-bg {
+            background: linear-gradient(160deg, #ffffff 0%, #f5f7ff 50%, #f8fafc 100%);
+        }
+
+        .header-text { opacity: 0.09; }
+        header:hover .header-text { opacity: 0.13; }
+
+        .disclaimer-brief {
+            color: rgba(31, 41, 55, 0.55) !important;
+            border-top-color: rgba(15, 23, 42, 0.1);
+        }
+
+        header h1,
+        .features h2,
+        .feature-card h3,
+        .contact h2,
+        .ai-links h2,
+        .footer-section h3 {
+            color: #111827;
+        }
+
+        header p,
+        .feature-card p,
+        .contact p,
+        .ai-links p {
+            color: rgba(31, 41, 55, 0.72);
+        }
+
+        header:hover p { color: rgba(31, 41, 55, 0.9); }
+
+        .btn {
+            color: #111827;
+            background: rgba(255, 255, 255, 0.8);
+            border-color: rgba(15, 23, 42, 0.12);
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.12);
+        }
+
+        .btn:hover {
+            background: #ffffff;
+            border-color: rgba(15, 23, 42, 0.2);
+            box-shadow: 0 15px 40px rgba(15, 23, 42, 0.16), 0 0 30px rgba(102, 126, 234, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        }
+
+        .glass-card {
+            background-color: rgba(255, 255, 255, 0.88);
+            border-color: rgba(15, 23, 42, 0.1);
+            box-shadow: 0 8px 32px rgba(15, 23, 42, 0.08);
+        }
+
+        .glass-card::after {
+            background: linear-gradient(90deg, transparent, rgba(15, 23, 42, 0.08), transparent);
+        }
+
+        .glass-card:hover {
+            background-color: #ffffff;
+            border-color: rgba(15, 23, 42, 0.16);
+            box-shadow: 0 20px 45px rgba(15, 23, 42, 0.14), 0 0 30px rgba(102, 126, 234, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+        }
+
+        .link-item {
+            color: rgba(31, 41, 55, 0.8);
+            background-color: rgba(248, 250, 252, 0.95);
+            border-color: rgba(15, 23, 42, 0.1);
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+        }
+
+        .link-item:hover {
+            color: #111827;
+            background: #ffffff;
+            border-color: rgba(15, 23, 42, 0.18);
+            box-shadow: 0 15px 35px rgba(15, 23, 42, 0.12), 0 0 25px rgba(102, 126, 234, 0.2);
+        }
+
+        .ai-subcategory-title {
+            color: rgba(31, 41, 55, 0.72);
+            border-bottom-color: rgba(15, 23, 42, 0.1);
+        }
+
+        .disclaimer-section {
+            border-top-color: rgba(15, 23, 42, 0.1);
+        }
+
+        .disclaimer-section h2,
+        .disclaimer {
+            color: rgba(31, 41, 55, 0.65) !important;
+        }
+
+        footer {
+            background-color: #f8fafc;
+            border-top-color: rgba(15, 23, 42, 0.1);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(31, 41, 55, 0.65);
+        }
+
+        .footer-section a:hover { color: #111827; }
+
+        .footer-bottom {
+            border-top-color: rgba(15, 23, 42, 0.1);
+            color: rgba(31, 41, 55, 0.5);
+        }
+
+        .visitor-count { border-top-color: rgba(15, 23, 42, 0.12); }
+        .visitor-count label,
+        .visitor-count #visitor-counter { color: rgba(31, 41, 55, 0.45); }
+        .mouse-follow { mix-blend-mode: multiply; }
     </style>
     <script>
         function handleScrollAnimation() {
@@ -906,12 +1040,11 @@
         </div>
     </section>
 
-    <!-- ========== [广告] Adsterra 原生横幅广告 (Native Banner / ID: 29436546) ========== -->
+    <!-- ========== [广告] Adsterra 原生横幅广告 ========== -->
     <div class="native-banner-wrapper" style="display: flex; justify-content: center; padding: var(--sp-md) 0;">
+        <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/877890afd4166308e925ed3123cda017"></script>
         <div id="container-877890afd4166308e925ed3123cda017"></div>
     </div>
-
-    <script async data-cfasync="false" src="https://pl29537045.effectivecpmnetwork.com/877890afd4166308e925ed3123cda017/invoke.js"></script>
     <!-- ========== [/广告] Adsterra 原生横幅广告 ========== -->
 
     <div class="main-content">
@@ -923,7 +1056,7 @@
             </div>
 
             <div class="ai-links glass-card scroll-animate bg-interactive" id="resources">
-                <h2>AI Related Resources</h2>
+                <h2>AI Resources</h2>
                 <p>Here are some common AI-related official website links for your quick access</p>
 
                 <div class="ai-subcategory">
